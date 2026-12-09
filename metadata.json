@@ -1,0 +1,6 @@
+{
+  "name": "WordL Retro",
+  "description": "A clean retro English Wordle platform with 4-letter and 5-letter modes, unlimited on-demand letter hints, smart keyboard elimination, and dark mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
